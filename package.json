@@ -1,0 +1,25 @@
+{
+  "name": "prisma-orm-with-express-js-postgres",
+  "version": "1.0.0",
+  "description": "npm init",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+   "server": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AaryaAdmane30/-Prisma-ORM-with-Express-JS-Postgres.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AaryaAdmane30/-Prisma-ORM-with-Express-JS-Postgres/issues"
+  },
+  "homepage": "https://github.com/AaryaAdmane30/-Prisma-ORM-with-Express-JS-Postgres#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
